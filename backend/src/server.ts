@@ -13,6 +13,7 @@ interface serverOptions {
     origin: string
 }
 
+
 export class Server{
     private readonly port:number;
     private readonly server = express();
